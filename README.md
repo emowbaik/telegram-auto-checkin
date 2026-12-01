@@ -12,6 +12,20 @@ Configuration-driven daily check-in via Telegram MTProto (Telethon), with an int
 - TOML defaults, strict input validation, explicit manual proxy (never automatic IP detection).
 - HTML-escaped reports, isolated target failures, session persistence outside the checkout, tests and lint/dependency-audit jobs.
 
+## Who is this for?
+
+- You run one or more Telegram accounts that need a daily command sent to a bot on a schedule.
+- You want proof of delivery: a status counts only after a **new reply from that target bot**, and the run exits non-zero if any account×target pair is missing.
+- You prefer explicit configuration: manual proxy URL, no auto-detected IPs, no hidden remote endpoints.
+- You want one codebase for an interactive terminal (Rich menu) and headless GitHub Actions or systemd (`--non-interactive`).
+
+Not for unsolicited messaging or anything that violates Telegram's terms or a target bot's rules. This project is not affiliated with any target bot.
+
+<!-- TODO(screenshot): replace this block with a real capture of `python main.py` saved as docs/screenshots/cli-menu.png -->
+> 📸 **Screenshot placeholder** — interactive Rich menu (`python main.py`).
+> Add `docs/screenshots/cli-menu.png`, then replace this block with:
+> `![Interactive Rich menu](docs/screenshots/cli-menu.png)`
+
 ## Quick start
 
 Requires Python 3.11+.
